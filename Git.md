@@ -7,7 +7,8 @@ GIT：分布式版本控制软件。
 GIT三种状态：
 1. **committed** //已提交，表示数据已经安全的保存在本地数据库中
 2. **modified** //已修改，表示修改了文件，但还没有保持到数据库中
-3. **staged**  //已暂存，表示对一个已修改文件的当前版本进行标记，使之包含在下次提交的快照中。
+3. **staged**  //已暂存，表示对一个已修改文件的当前版本进行标记，使之包含在下次提交的快照中。<br/>
+
 ![Git三个工作区域：工作目录、暂存区域、Git仓库](http://upload-images.jianshu.io/upload_images/4858350-46a7bb14ff332712.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 **Git仓库** ：用来放元数据和对象数据库的地方，``git init``初始化本地一个目录（也就是平常说的文件夹，而文件就是文件夹中的文件）为仓库，这个目录就是仓库了。
@@ -37,8 +38,10 @@ GIT三种状态：
 ``$ git add . // . 表示所有文件`` <br/>
  ``$ git commit -am"modified"``  <br/>
 ``$ git push -u origin master`` <br/>
-![👳文件状态变化周期](http://upload-images.jianshu.io/upload_images/4858350-b57f9458b4ad7f6b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-4. ``$ git add  文件名 //跟踪文件，说明这个文件在之前的Git快照中不存在的`` <br/>
+
+![👳文件状态变化周期](http://upload-images.jianshu.io/upload_images/4858350-b57f9458b4ad7f6b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)<br/>
+4.流程 <br/>
+``$ git add  文件名 //跟踪文件，说明这个文件在之前的Git快照中不存在的`` <br/>
 ``$ git status -b 查看相关状态``<br/>
  ``$ git diff //当你的一个文件暂存之后，你又进行了修改，那你使用此命令可以查看修改的地方 ``<br/>
 ``要查看已暂存的将要添加到下次提交里的内容，可以用 git diff --cached 命令。请注意，git diff 本身只显示尚未暂存的改动，而不是自上次提交以来所做的所有改动。 所以有时候你一下子暂存了所有更新过的文件后，运行 git diff 后却什么也没有，就是这个原因。``<br/>
