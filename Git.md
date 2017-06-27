@@ -31,7 +31,10 @@ GIT三种状态：
 1. ``$ git config --global user.name "your name"``
  ``$ git config --global user.email  your email ``
 2. ``$ git clone url`` //克隆你想要克隆的github上的url
-3. 现在你有了一个Git仓库了，并且对其中的文件进行了修改。然后你想要上传到你的github账号上去。``$ git add . // . 表示所有文件`` ``$ git commit -am"modified"`` ``$ git push -u origin master``
+3. 现在你有了一个Git仓库了，并且对其中的文件进行了修改。然后你想要上传到你的github账号上去。
+``$ git add . // . 表示所有文件``
+ ``$ git commit -am"modified"`` 
+``$ git push -u origin master``
 ![👳文件状态变化周期](http://upload-images.jianshu.io/upload_images/4858350-b57f9458b4ad7f6b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 4. ``$ git add  文件名 //跟踪文件，说明这个文件在之前的Git快照中不存在的``
 ``$ git status -b 查看相关状态``
