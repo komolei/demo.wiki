@@ -51,7 +51,7 @@ GIT三种状态：
 `` $ git mv  //移动或重命名``<br/>
 ``$ git reset HEAD [file] //将追踪的文件（也就是加入暂存区的文件拿出来），变成未追踪的状态``<br/>
 ``$ git checkout --[filename] //会将对文件所做的所有修改（modified）都取消``<br/>
-现在你已经将仓库修改完毕了，就想把自己的仓推送到https://github.com 上去展示。
+现在你已经将仓库修改完毕了，就想把自己的仓推送到https://github.com 上去展示。<br/>
 5. 推送仓库<br/>
  ``$ git remote  [-v]  //查看仓库信息 `` [ 文档](https://git-scm.com/book/zh/v2/Git-%E5%9F%BA%E7%A1%80-%E8%BF%9C%E7%A8%8B%E4%BB%93%E5%BA%93%E7%9A%84%E4%BD%BF%E7%94%A8)<br/>
 ``$ gti remote show [remote-name] //查看远端仓库更多的信息``<br/>
